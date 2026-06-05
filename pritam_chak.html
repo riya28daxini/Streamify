@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+    <title>Pritam Chakraborty</title>
+    <style>
+        body {
+            background-color: black;
+            color: white;
+            font-family: 'Times New Roman', Times, serif;
+        }
+        h1 {
+            color: rgb(221, 38, 160);
+            font-size: 50px;
+            text-align: center;
+        }
+        .container {
+            display: flex;
+            align-items: center; 
+            justify-content: center;
+            gap: 40px; 
+            margin: 50px;
+        }
+        img {
+            height: 300px;
+            width: 300px;
+        }
+        .text {
+            max-width: 600px;
+            font-size: 25px;
+            color: rgb(194, 105, 214);
+            line-height: 1.5; 
+        }
+        h2{
+            color: rgb(221, 38, 160);
+            font-size: 50px;
+            text-align: center;
+        }
+        li{
+            color: rgb(60, 107, 160);
+            font-size: 35px;
+            margin-left: 25px;
+        }
+        .kar{
+            display: none;
+            background-color: rgb(126, 170, 220);
+            color:  rgb(221, 38, 160); 
+            padding: 20px; 
+            margin: 20px;
+            border: 2px solid rgb(221, 38, 160);
+            border-radius: 10px;      
+        }
+        h3{
+            font-size: large;
+            margin-left: 50px;
+        }
+        button{
+            background-color: rgb(221, 38, 160);
+            color: rgb(60, 107, 160);
+            margin-left: 50px;
+            height: 50px;
+            width: 50px;
+            border-radius: 10px;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>PRITAM CHAKRABORTY</h1>
+
+    <div class="container">
+        <img src="pritam_chak.jpeg" alt="Pritam Chakraborty">
+        <p class="text">
+            Pritam Chakraborty, known mononymously as Pritam, is a renowned Indian music composer, instrumentalist, music producer, and
+            singer, with a career spanning over two decades and composing music for over 125 Bollywood films.
+        </p>
+    </div>
+
+    <h2>List of Songs</h2>
+    <ol>
+        <li id="pritam1" onclick="pritam1()">Tum Se Hi</li>
+        <div id="s1" class="kar">
+            <h3>Song Name: Tum Se Hi</h3>
+            <h3>Minutes: 4:22</h3>
+            <h3>Release Year: 2007</h3>
+            <h3>Listeners: 134,762,543</h3>
+            <audio id="audioPlayer1">
+                <source src="Tum Se Hi - Jab We Met 128 Kbps.mp3" type="audio/mpeg">
+            </audio>
+            <button onclick="playAudio('audioPlayer1')">Play</button>
+            <button onclick="pauseAudio('audioPlayer1')">Pause</button>
+        </div>
+        <br>
+        <li id="pritam2" onclick="pritam2()">Subhanallah</li>
+        <div id="s2" class="kar">
+            <h3>Song Name: Subhanallah</h3>
+            <h3>Minutes: 4:45</h3>
+            <h3>Release Year: 2013</h3>
+            <h3>Listeners: 89,547,234</h3>
+            <audio id="audioPlayer2">
+                <source src="Subhanallah - Yeh Jawaani Hai Deewani 128 Kbps.mp3" type="audio/mpeg">
+            </audio>
+            <button onclick="playAudio('audioPlayer2')">Play</button>
+            <button onclick="pauseAudio('audioPlayer2')">Pause</button>
+        </div>
+        <br>
+        <li id="pritam3" onclick="pritam3()">Shayad</li>
+        <div id="s3" class="kar">
+            <h3>Song Name: Shayad</h3>
+            <h3>Minutes: 4:07</h3>
+            <h3>Release Year: 2020</h3>
+            <h3>Listeners: 76,245,123</h3>
+            <audio id="audioPlayer3">
+                <source src="Shayad (Reprise) - Love Aaj Kal 192 Kbps.mp3" type="audio/mpeg">
+            </audio>
+            <button onclick="playAudio('audioPlayer3')">Play</button>
+            <button onclick="pauseAudio('audioPlayer3')">Pause</button>
+        </div>
+        <br>
+        <li id="pritam4" onclick="pritam4()">Tum Kya Mile</li>
+        <div id="s4" class="kar">
+            <h3>Song Name: Tum Kya Mile</h3>
+            <h3>Minutes: 4:37</h3>
+            <h3>Release Year: 2024</h3>
+            <h3>Listeners: 235,476,731</h3>
+            <audio id="audioPlayer4">
+                <source src="Tum Kya Mile Shreyas Version - Rocky Aur Rani Kii Prem Kahaani 128 Kbps.mp3" type="audio/mpeg">
+            </audio>
+            <button onclick="playAudio('audioPlayer4')">Play</button>
+            <button onclick="pauseAudio('audioPlayer4')">Pause</button>
+        </div>
+        <br>
+        <li id="pritam5" onclick="pritam5()">Ilahi</li>
+        <div id="s5" class="kar">
+            <h3>Song Name: Ilahi</h3>
+            <h3>Minutes: 3:48</h3>
+            <h3>Release Year: 2013</h3>
+            <h3>Listeners: 149,428,355</h3>
+            <audio id="audioPlayer5">
+                <source src="Ilahi - Yeh Jawaani Hai Deewani 128 Kbps.mp3" type="audio/mpeg">
+            </audio>
+            <button onclick="playAudio('audioPlayer5')">Play</button>
+            <button onclick="pauseAudio('audioPlayer5')">Pause</button>
+        </div>
+        <br>
+    </ol>
+<script>
+     function playAudio(id) {
+            var audio = document.getElementById(id);
+            audio.play();
+        }
+        function pauseAudio(id) {
+            var audio = document.getElementById(id);
+            audio.pause();
+        }
+    $(document).ready(function(){
+        $("#pritam1").click(function pritam1(){ $("#s1").toggle("slow"); });
+        $("#pritam2").click(function pritam2(){ $("#s2").toggle("slow"); });
+        $("#pritam3").click(function pritam3(){ $("#s3").toggle("slow"); });
+        $("#pritam4").click(function pritam4(){ $("#s4").toggle("slow"); });
+        $("#pritam5").click(function pritam5(){ $("#s5").toggle("slow"); });
+    });
+</script>
+</body>
+</html>

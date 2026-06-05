@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Document</title>
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+</head>
+<style>
+    body {
+        background-color: black;
+    }
+    h1 {
+        color: rgb(60, 107, 160);
+        font-family: 'Times New Roman', Times, serif;
+        font-size: 50px;
+        text-align: center;
+    }
+    h2 {
+        color: rgb(221, 38, 160);
+        font-family: 'Times New Roman', Times, serif;
+        font-size: 50px;
+    }
+    li {
+        color: rgb(60, 107, 160);
+        font-size: 35px;
+        margin-left: 25px;
+        margin: 10px; 
+    }
+    div {
+        display: none; 
+        position: absolute;
+        left: 80%; 
+        top: 80%;
+        transform: translate(-50%, -50%); 
+        background-color: rgb(126, 170, 220);
+        color: rgb(221, 38, 160); 
+        padding: 20px; 
+        margin: 20px;
+        border: 2px solid rgb(221, 38, 160);
+        border-radius: 10px;
+        text-align: center;
+    }
+    h3 {
+        font-size: large;
+    }
+</style>
+<body>
+
+    <h1><i>CLASSIFICATION AS PER MOOD</i></h1>
+    <h2>Romantic Songs</h2>
+    <ul>
+        <li id="s1">Tum Hi Ho</li>
+        <li id="s2">Humdard</li>
+        <li id="s3">Sajani</li>
+    </ul>
+    <h2>Sad Songs</h2>
+    <ul>
+        <li id="s4">Agar Tum Sath Ho</li>
+        <li id="s5">Shayad</li>
+        <li id="s6">Chale Aana</li>
+    </ul>
+    <h2>Punjabi Songs</h2>
+    <ul>
+        <li id="s7">Old Money</li>
+        <li id="s8">With You</li>
+        <li id="s9">Excuses</li>
+    </ul>
+
+    <div id="so1">
+        <img src="tum hi ho.webp" width="200px">
+        <h3>Singer: Arijit Singh</h3>
+        <h3>Song Name: Tum Hi Ho</h3>
+        <h3>Minutes: 4:22</h3>
+        <h3>Release Year: 2013</h3>
+        <h3>Listeners: 450,321,908</h3>
+        <audio controls>
+            <source src="Tum Hi Ho - Aashiqui 2 128 Kbps.mp3" type="audio/mpeg">
+        </audio>
+    </div>
+    <div id="so2">
+        <img src="hamdard.jpg" width="200px">
+        <h3>Singer: Arijit Singh</h3>
+        <h3>Song Name: Hamdard</h3>
+        <h3>Minutes: 3:56</h3>
+        <h3>Release Year: 2014</h3>
+        <h3>Listeners: 230,987,654</h3>
+        <audio controls>
+            <source src="Humdard - Ek Villain 128 Kbps.mp3" type="audio/mpeg">
+        </audio>
+    </div>
+
+    <div id="so3">
+        <img src="sajni.jpg" width="200px">
+        <h3>Singer: Arijit Singh</h3>
+        <h3>Song Name: Sajni</h3>
+        <h3>Minutes: 2:50</h3>
+        <h3>Release Year: 2023</h3>
+        <h3>Listeners: 85,562,310</h3>
+        <audio controls>
+            <source src="Sajni - Laapataa Ladies 128 Kbps.mp3" type="audio/mpeg">
+        </audio>
+    </div>
+
+    <div id="so4">
+        <img src="agar tum saath ho.jpeg" width="200px">
+        <h3>Singer: Arijit Singh</h3>
+        <h3>Song Name: Agar Tum Saath Ho</h3>
+        <h3>Minutes: 5:41</h3>
+        <h3>Release Year: 2015</h3>
+        <h3>Listeners: 340,876,543</h3>
+        <audio controls>
+            <source src="Agar Tum Saath Ho - Tamasha 128 Kbps.mp3" type="audio/mpeg">
+        </audio>
+    </div>
+
+    <div id="so5">
+        <img src="shayad.jpeg" width="200px">
+        <h3>Singer: Pritam Chakraborty</h3>
+        <h3>Song Name: Shayad</h3>
+        <h3>Minutes: 4:07</h3>
+        <h3>Release Year: 2020</h3>
+        <h3>Listeners: 76,245,123</h3>
+        <audio controls>
+            <source src="Shayad (Reprise) - Love Aaj Kal 192 Kbps.mp3" type="audio/mpeg">
+        </audio>
+    </div>
+
+    <div id="so6">
+        <img src="chale aana.jpeg" width="200px">
+        <h3>Singer: Arman Malik</h3>
+        <h3>Song Name: Chale Aana</h3>
+        <h3>Minutes: 3:24</h3>
+        <h3>Release Year: 2019</h3>
+        <h3>Listeners: 150,567,892</h3>
+        <audio controls>
+            <source src="Chale Aana - De De Pyaar De 128 Kbps.mp3" type="audio/mpeg">
+        </audio>
+    </div>
+
+    <div id="so7">
+        <img src="old money.jpeg" width="200px">
+        <h3>Singer: Ap Dhillon</h3>
+        <h3>Song Name: Old Money</h3>
+        <h3>Minutes: 3:05</h3>
+        <h3>Release Year: 2024</h3>
+        <h3>Listeners: 78,394,210</h3>
+        <audio controls>
+            <source src="Old Money - AP Dhillon 128 Kbps.mp3" type="audio/mpeg">
+        </audio>
+    </div>
+
+    <div id="so8">
+        <img src="with you.jpg" width="200px">
+        <h3>Singer: Ap Dhillon</h3>
+        <h3>Song Name: With you</h3>
+        <h3>Minutes: 2:34</h3>
+        <h3>Release Year: 2023</h3>
+        <h3>Listeners: 211,972,059</h3>
+        <audio controls>
+            <source src="With You Ap Dhillon 128 Kbps.mp3" type="audio/mpeg">
+        </audio>
+    </div>
+
+    <div id="so9">
+        <img src="excuses.jpg" width="200px">
+        <h3>Singer: Ap Dhillon</h3>
+        <h3>Song Name: Excuses</h3>
+        <h3>Minutes: 3:20</h3>
+        <h3>Release Year: 2021</h3>
+        <h3>Listeners: 210,457,890</h3>
+        <audio controls>
+            <source src="Excuses Ap Dhillon 128 Kbps.mp3" type="audio/mpeg">
+        </audio>
+    </div>
+
+
+<script>
+    $(document).ready(function(){
+        $("#s1").click(function(){
+            $("#so1").toggle().animate({
+                left: "70%",
+            }, 5000);
+        });
+
+        $("#s2").click(function(){
+            $("#so2").toggle().animate({
+                left: "70%",
+            }, 5000);
+        });
+
+        $("#s3").click(function(){
+            $("#so3").toggle().animate({
+                left: "70%",
+            }, 5000);
+        });
+
+        $("#s4").click(function(){
+            $("#so4").toggle().animate({
+                left: "70%",
+            }, 5000);
+        });
+        $("#s5").click(function(){
+            $("#so5").toggle().animate({
+                left: "70%",
+            }, 5000);
+        });
+        $("#s6").click(function(){
+            $("#so6").toggle().animate({
+                left: "70%",
+            }, 5000);
+        });
+
+        $("#s7").click(function(){
+            $("#so7").toggle().animate({
+                left: "70%",
+            }, 5000);
+        });
+
+        $("#s8").click(function(){
+            $("#so8").toggle().animate({
+                left: "70%",
+            }, 5000);
+        });
+
+        $("#s9").click(function(){
+            $("#so9").toggle().animate({
+                left: "70%",
+            }, 5000);
+        });
+    });
+</script>
+
+</body>
+</html>

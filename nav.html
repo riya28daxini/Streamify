@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Document</title>
+    <style>
+        body{
+            background-color: black;
+        }
+        h1{
+            color: rgb(185, 57, 151);
+            font-family:'Times New Roman', Times, serif;
+            position: absolute;
+            left: 200px;
+            top:15px;
+            font-size: 50px;
+        }
+        
+        img.main{
+            position:absolute;
+            left: 12px;
+            top:12px;    
+            height:120px;
+            width: 150px;
+        }
+
+    img.sub{
+        height: 100px;
+        width: 100px;
+        position: absolute;
+        left: 600px;
+        top:20px;
+        animation: sub 3s infinite ease-in-out alternate;
+    }
+
+    @keyframes sub {
+    0% { left: 570px; transform: rotate(0deg); }
+    50% { left: 935px; transform: rotate(90deg); }
+    100% { left: 1300px; transform: rotate(180deg); }
+    }
+
+    button{
+        position: relative;
+        left:92%;
+        top:35px;
+        height: 70px;
+        width: 90px;
+        background-color: rgb(51, 50, 50);
+        color: aliceblue;
+        border-radius: 20px;
+    }
+
+    </style>
+</head>
+<body>
+    <h1><i>STREAMIFY</i></h1>
+
+<img  class="main" src="4e394c47-51b8-4124-8af4-0d5a91136b3f.webp">
+<img class="sub" src="sy-removebg-preview.png">
+<a href="SignUp.html" target="frame2"><button>Sign Up</button></a>
+
+</body>
+</html>

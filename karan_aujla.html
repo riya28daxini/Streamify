@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+    <title>Document</title>
+    <style>
+        body {
+            background-color: black;
+            color: white;
+            font-family: 'Times New Roman', Times, serif;
+        }
+        h1 {
+            color: rgb(221, 38, 160);
+            font-size: 50px;
+            text-align: center;
+        }
+        .container {
+            display: flex;
+            align-items: center; 
+            justify-content: center;
+            gap: 40px; 
+            margin: 50px;
+        }
+        img {
+            height: 300px;
+            width: 300px;
+        }
+        .text {
+            max-width: 600px;
+            font-size: 25px;
+            color: rgb(194, 105, 214);
+            line-height: 1.5; 
+        }
+        h2{
+            color: rgb(221, 38, 160);
+            font-size: 50px;
+            text-align: center;
+        }
+        li{
+            color: rgb(60, 107, 160);
+            font-size: 35px;
+            margin-left: 25px;
+        }
+        .kar{
+            display: none;
+            background-color: rgb(126, 170, 220);
+            color:  rgb(221, 38, 160); 
+            padding: 20px; 
+            margin: 20px;
+            border: 2px solid rgb(221, 38, 160);
+            border-radius: 10px;      
+        }
+        h3{
+            font-size: large;
+            margin-left: 50px;
+
+        }
+        button{
+            background-color: rgb(221, 38, 160);
+            color: rgb(60, 107, 160);
+            margin-left: 50px;
+            height: 50px;
+            width: 50px;
+            border-radius: 10px;
+            
+        }
+        
+    </style>
+</head>
+<body>
+
+    <h1>KARAN AUJLA</h1>
+
+    <div class="container">
+        <img src="karan_aujla.jpeg" alt="Karan Aujla">
+        <p class="text">
+            Karan Aujla is approaching 3 billion views on YouTube, 
+            has garnered over one billion audio streams, 17 million Spotify monthly listeners and 8 million followers across his social media channels. 
+            His cumulative musical experience has resulted in a fusion of Punjabi and North American sounds, where Karan serves as a cultural bridge.
+        </p>
+    </div>
+
+    <h2>List of Songs</h2>
+    <ol>
+        <li id="kar1" onclick="kar1()">
+            Wavy<br></li>
+            <div id="s1" class="kar">
+                <h3>Song Name: Wavy</h3>
+                <h3>Minutes: 2.41</h3>
+                <h3>Release Year: 2024</h3>
+                <h3>Listeners: 92,998,544</h3>
+                <audio id="audioPlayerkar1">
+                    <source src="Wavy - Karan Aujla 128 Kbps.mp3" type="audio/mpeg">
+                </audio>
+                <button onclick="playAudio('audioPlayerkar1')">Play</button>
+                <button onclick="pauseAudio('audioPlayerkar1')">Pause</button>
+                  
+            </div>
+        <br>
+        <li id="kar2" onclick="kar2()">
+            Tauba Tauba<br></li>
+            <div id="s2" class="kar">
+                <h3>Song Name: Tauba Tauba</h3>
+                <h3>Minutes: 3:27</h3>
+                <h3>Release Year: 2024</h3>
+                <h3>Listeners: 174,360,938</h3>
+                <audio id="audioPlayerkar2">
+                    <source src="Tauba Tauba - Bad Newz 128 Kbps.mp3" type="audio/mpeg">
+                  </audio>
+                  <button onclick="playAudio('audioPlayerkar2')">Play</button>
+                  <button onclick="pauseAudio('audioPlayerkar2')">Pause</button>
+                  
+            </div>
+        <br>
+        <li id="kar3" onclick="kar3()">
+            Aaye Haaye<br></li>
+            <div id="s3" class="kar">
+                <h3>Song Name: Aaye Haaye</h3>
+                <h3>Minutes: 3:15</h3>
+                <h3>Release Year: 2024</h3>
+                <h3>Listeners: 32,927,866</h3>
+                <audio id="audioPlayerkar3">
+                    <source src="Aaye Haaye - Time To Dance 128 Kbps.mp3" type="audio/mpeg">
+                  </audio>
+                  <button onclick="playAudio('audioPlayerkar3')">Play</button>
+                  <button onclick="pauseAudio('audioPlayerkar3')">Pause</button>
+                  
+            </div>
+        <br>
+        <li id="kar4" onclick="kar4()">
+            White Brown Black<br></li>
+            <div id="s4" class="kar">
+                <h3>Song Name: White Brown Black</h3>
+                <h3>Minutes: 2:25 </h3>
+                <h3>Release Year: 2022</h3>
+                <h3>Listeners: 254,001,752</h3>
+                <audio id="audioPlayerkar4">
+                    <source src="White Brown Black - Karan Aujla 128 Kbps.mp3" type="audio/mpeg">
+                  </audio>
+                  <button onclick="playAudio('audioPlayerkar4')">Play</button>
+                  <button onclick="pauseAudio('audioPlayerkar4')">Pause</button>
+              
+            </div>
+        <br>
+        <li id="kar5" onclick="kar5()">
+            Tell Me<br></li>
+            <div id="s5" class="kar">
+                <h3>Song Name: Tell Me</h3>
+                <h3>Minutes: 3:06</h3>
+                <h3>Release Year: 2025</h3>
+                <h3>Listeners: 7,613,089</h3>
+                <audio id="audioPlayerkar5">
+                    <source src="Tell Me Karan Aujla 128 Kbps.mp3" type="audio/mpeg">
+                  </audio>
+                  <button onclick="playAudio('audioPlayerkar5')">Play</button>
+                  <button onclick="pauseAudio('audioPlayerkar5')">Pause</button>
+                  
+            </div>
+        <br>
+    </ol>
+<script>
+
+function playAudio(id) {
+            var audio = document.getElementById(id);
+            audio.play();
+        }
+        function pauseAudio(id) {
+            var audio = document.getElementById(id);
+            audio.pause();
+        }
+
+   $(document).ready(function(){
+
+    $("#kar1").click(function kar1(){ $("#s1").toggle("slow"); });
+    $("#kar2").click(function kar2(){ $("#s2").toggle("slow"); });
+    $("#kar3").click(function kar3(){ $("#s3").toggle("slow"); });
+    $("#kar4").click(function kar4(){ $("#s4").toggle("slow"); });
+    $("#kar5").click(function kar5(){ $("#s5").toggle("slow"); });
+         
+      });
+</script>
+</body>
+</html>

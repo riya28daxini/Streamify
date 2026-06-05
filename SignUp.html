@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Document</title>
+    <style>
+        body {
+            font-family: 'Times New Roman', Times, serif;
+            background-color: black;
+            text-align: center;
+            margin-top: 50px;
+        }
+        form {
+            display: inline-block;
+            text-align: left;
+            background: rgb(243, 126, 211);
+            padding: 80px;
+            border-radius: 10px;
+            color: rgb(37, 96, 164);
+            box-shadow: 5px 5px 10px gray;
+        }
+        #submit{
+            background-color: rgb(37, 96, 164);
+            height: 50px;
+            width: 80px;
+            border-radius: 20px;
+            position: relative;
+            left:100px;
+        }
+    </style>
+</head>
+<body>
+    
+        <form id="form">
+            <h2 align="center">Registration Form</h2><hr>
+            <p>Name: <input type="text" name="name" id="name" placeholder="Enter your full name"><br></p>
+            <p>Phone No. : <input type="tel" name="number" id="number" placeholder="Enter your contact number"><br></p>
+            <p>Mail Id. : <input type="email" name="email" id="email" placeholder="Enter your mail number"><br></p>
+            <p>Password : <input type="password" name="password" id="password" placeholder="Enter a strong password"><br></p>
+            <p>Confrim password : <input type="password" name="confrimpassword" id="confrimPassword" placeholder="Re-enter password"><br></p>
+            <p><input type="submit" value="Submit" id="submit" action="frame2.html"></p>
+        </form>
+    <script>
+           document.getElementById("form").onsubmit = function(event){
+    event.preventDefault(); 
+
+    const name = document.getElementById("name").value;
+    const phoneNo = document.getElementById("number").value;
+    const mailId = document.getElementById("email").value;
+    const password = document.getElementById("password").value;
+    const confirmPassword = document.getElementById("confrimPassword").value;
+
+    let error = "";
+
+    if(name == "" || phoneNo == "" || mailId == "" || password == "" || confirmPassword == ""){
+        error += "Field must not be empty\n\n";
+    }
+
+    if(phoneNo.length < 10){
+        error += "Phone number must have 10 digits.\n\n";
+    }
+
+    if(password.length < 6){
+        error += "Password must contain at least 6 characters.\n\n";
+    }
+    
+    if(password !== confirmPassword){
+        error += "Confirm password must match the password.\n\n";
+    }
+
+    if(error == ""){
+        alert("Form submitted successfully.");
+        window.location.href = 'frame2.html'; 
+    } else {
+        alert(error);
+    }
+};
+
+
+            
+            
+    
+
+    </script>
+</body>
+</html>

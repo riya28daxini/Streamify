@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+    <title>Arijit Singh</title>
+    <style>
+        body {
+            background-color: black;
+            color: white;
+            font-family: 'Times New Roman', Times, serif;
+        }
+        h1 {
+            color: rgb(221, 38, 160);
+            font-size: 50px;
+            text-align: center;
+        }
+        .container {
+            display: flex;
+            align-items: center; 
+            justify-content: center;
+            gap: 40px; 
+            margin: 50px;
+        }
+        img {
+            height: 300px;
+            width: 300px;
+        }
+        .text {
+            max-width: 600px;
+            font-size: 25px;
+            color: rgb(194, 105, 214);
+            line-height: 1.5; 
+        }
+        h2{
+            color: rgb(221, 38, 160);
+            font-size: 50px;
+            text-align: center;
+        }
+        li{
+            color: rgb(60, 107, 160);
+            font-size: 35px;
+            margin-left: 25px;
+        }
+        .kar{
+            display: none;
+            background-color: rgb(126, 170, 220);
+            color:  rgb(221, 38, 160); 
+            padding: 20px; 
+            margin: 20px;
+            border: 2px solid rgb(221, 38, 160);
+            border-radius: 10px;      
+        }
+        h3{
+            font-size: large;
+            margin-left: 50px;
+        }
+        button{
+            background-color: rgb(221, 38, 160);
+            color: rgb(60, 107, 160);
+            margin-left: 50px;
+            height: 50px;
+            width: 50px;
+            border-radius: 10px;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>ARJIT SINGH</h1>
+
+    <div class="container">
+        <img src="arjit_singh.jpeg" alt="Arijit Singh">
+        <p class="text">
+            Arijit Singh, an Indian playback singer, began his music journey with training in Indian classical music and Rabindra Sangeet, 
+            gaining initial recognition through the reality show "Fame Gurukul". His breakthrough came with the song "Tum Hi Ho" from "Aashiqui 2", 
+            leading to widespread acclaim and a successful career.
+        </p>
+    </div>
+
+    <h2>List of Songs</h2>
+    <ol>
+        <li id="ar1" onclick="ar1()">Sajni</li>
+        <div id="s1" class="kar">
+            <h3>Song Name: Sajni</h3>
+            <h3>Minutes: 3:55</h3>
+            <h3>Release Year: 2023</h3>
+            <h3>Listeners: 85,562,310</h3>
+            <audio id="audioPlayerar1">
+                <source src="Sajni - Laapataa Ladies 128 Kbps.mp3" type="audio/mpeg">
+            </audio>
+            <button onclick="playAudio('audioPlayerar1')">Play</button>
+            <button onclick="pauseAudio('audioPlayerar1')">Pause</button>
+        </div>
+        <br>
+        <li id="ar2" onclick="ar2()">Satranga</li>
+        <div id="s2" class="kar">
+            <h3>Song Name: Satranga</h3>
+            <h3>Minutes: 4:12</h3>
+            <h3>Release Year: 2023</h3>
+            <h3>Listeners: 120,457,894</h3>
+            <audio id="audioPlayerar2">
+                <source src="Satranga - Animal 128 Kbps.mp3" type="audio/mpeg">
+            </audio>
+            <button onclick="playAudio('audioPlayerar2')">Play</button>
+            <button onclick="pauseAudio('audioPlayerar2')">Pause</button>
+        </div>
+        <br>
+        <li id="ar3" onclick="ar3()">Humdard</li>
+        <div id="s3" class="kar">
+            <h3>Song Name: Humdard</h3>
+            <h3>Minutes: 3:56</h3>
+            <h3>Release Year: 2014</h3>
+            <h3>Listeners: 230,987,654</h3>
+            <audio id="audioPlayerar3">
+                <source src="Humdard - Ek Villain 128 Kbps.mp3" type="audio/mpeg">
+            </audio>
+            <button onclick="playAudio('audioPlayerar3')">Play</button>
+            <button onclick="pauseAudio('audioPlayerar3')">Pause</button>
+        </div>
+        <br>
+        <li id="ar4" onclick="ar4()">Tum Hi Ho</li>
+        <div id="s4" class="kar">
+            <h3>Song Name: Tum Hi Ho</h3>
+            <h3>Minutes: 4:22</h3>
+            <h3>Release Year: 2013</h3>
+            <h3>Listeners: 450,321,908</h3>
+            <audio id="audioPlayerar4">
+                <source src="Tum Hi Ho - Aashiqui 2 128 Kbps.mp3" type="audio/mpeg">
+            </audio>
+            <button onclick="playAudio('audioPlayerar4')">Play</button>
+            <button onclick="pauseAudio('audioPlayerar4')">Pause</button>
+        </div>
+        <br>
+        <li id="ar5" onclick="ar5()">Agar Tum Saath Ho</li>
+        <div id="s5" class="kar">
+            <h3>Song Name: Agar Tum Saath Ho</h3>
+            <h3>Minutes: 5:41</h3>
+            <h3>Release Year: 2015</h3>
+            <h3>Listeners: 340,876,543</h3>
+            <audio id="audioPlayerar5">
+                <source src="Agar Tum Saath Ho - Tamasha 128 Kbps.mp3" type="audio/mpeg">
+            </audio>
+            <button onclick="playAudio('audioPlayerar5')">Play</button>
+            <button onclick="pauseAudio('audioPlayerar5')">Pause</button>
+        </div>
+        <br>
+    </ol>
+<script>
+    function playAudio(id) {
+            var audio = document.getElementById(id);
+            audio.play();
+        }
+        function pauseAudio(id) {
+            var audio = document.getElementById(id);
+            audio.pause();
+        }
+    $(document).ready(function(){
+        $("#ar1").click(function ar1(){ $("#s1").toggle("slow"); });
+        $("#ar2").click(function ar2(){ $("#s2").toggle("slow"); });
+        $("#ar3").click(function ar3(){ $("#s3").toggle("slow"); });
+        $("#ar4").click(function ar4(){ $("#s4").toggle("slow"); });
+        $("#ar5").click(function ar5(){ $("#s5").toggle("slow"); });
+    });
+</script>
+</body>
+</html>

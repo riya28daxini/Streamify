@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+    <title>AP Dhillon</title>
+    <style>
+        body {
+            background-color: black;
+            color: white;
+            font-family: 'Times New Roman', Times, serif;
+        }
+        h1 {
+            color: rgb(221, 38, 160);
+            font-size: 50px;
+            text-align: center;
+        }
+        .container {
+            display: flex;
+            align-items: center; 
+            justify-content: center;
+            gap: 40px; 
+            margin: 50px;
+        }
+        img {
+            height: 300px;
+            width: 300px;
+        }
+        .text {
+            max-width: 600px;
+            font-size: 25px;
+            color: rgb(194, 105, 214);
+            line-height: 1.5; 
+        }
+        h2{
+            color: rgb(221, 38, 160);
+            font-size: 50px;
+            text-align: center;
+        }
+        li{
+            color: rgb(60, 107, 160);
+            font-size: 35px;
+            margin-left: 25px;
+        }
+        .kar{
+            display: none;
+            background-color: rgb(126, 170, 220);
+            color:  rgb(221, 38, 160); 
+            padding: 20px; 
+            margin: 20px;
+            border: 2px solid rgb(221, 38, 160);
+            border-radius: 10px;      
+        }
+        h3{
+            font-size: large;
+            margin-left: 50px;
+        }
+        button{
+            background-color: rgb(221, 38, 160);
+            color: rgb(60, 107, 160);
+            margin-left: 50px;
+            height: 50px;
+            width: 50px;
+            border-radius: 10px;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>AP DHILLON</h1>
+
+    <div class="container">
+        <img src="ap_dillon.jpeg" alt="AP Dhillon">
+        <p class="text">
+            AP Dhillon, hailing from Punjab, India, is a remarkable Punjabi singer, songwriter, and musical prodigy. 
+            He has captured hearts worldwide with his soulful voice, meaningful lyrics, and an innate ability to infuse modern 
+            and traditional Punjabi sounds into his music. AP Dhillon is currently the highest streaming Punjabi artist globally.
+        </p>
+    </div>
+
+    <h2>List of Songs</h2>
+    <ol>
+        <li id="ap1" onclick="ap1()">Afsos</li>
+        <div id="s1" class="kar">
+            <h3>Song Name: Afsos</h3>
+            <h3>Minutes: 2:58</h3>
+            <h3>Release Year: 2023</h3>
+            <h3>Listeners: 85,764,230</h3>
+            <audio id="audioPlayer1">
+                <source src="Afsos Anuv Jain 128 Kbps.mp3" type="audio/mpeg">
+            </audio>
+            <button onclick="playAudio('audioPlayer1')">Play</button>
+            <button onclick="pauseAudio('audioPlayer1')">Pause</button>
+        </div>
+        <br>
+        <li id="ap2" onclick="ap2()">Excuses</li>
+        <div id="s2" class="kar">
+            <h3>Song Name: Excuses</h3>
+            <h3>Minutes: 3:20</h3>
+            <h3>Release Year: 2021</h3>
+            <h3>Listeners: 210,457,890</h3>
+            <audio id="audioPlayer2">
+                <source src="Excuses Ap Dhillon 128 Kbps.mp3" type="audio/mpeg">
+            </audio>
+            <button onclick="playAudio('audioPlayer2')">Play</button>
+            <button onclick="pauseAudio('audioPlayer2')">Pause</button>
+        </div>
+        <br>
+        <li id="ap3" onclick="ap3()">Old Money</li>
+        <div id="s3" class="kar">
+            <h3>Song Name: Old Money</h3>
+            <h3>Minutes: 3:05</h3>
+            <h3>Release Year: 2024</h3>
+            <h3>Listeners: 78,394,210</h3>
+            <audio id="audioPlayer3">
+                <source src="Old Money - AP Dhillon 128 Kbps.mp3" type="audio/mpeg">
+            </audio>
+            <button onclick="playAudio('audioPlayer3')">Play</button>
+            <button onclick="pauseAudio('audioPlayer3')">Pause</button>
+        </div><br>
+        <li id="ap4" onclick="ap4()">Faraar</li>
+        <div id="s4" class="kar">
+            <h3>Song Name: Faraar</h3>
+            <h3>Minutes: 2:10</h3>
+            <h3>Release Year: 2019</h3>
+            <h3>Listeners: 127,112,778</h3>
+            <audio id="audioPlayer4">
+                <source src="Faraar - Akull 128 Kbps.mp3" type="audio/mpeg">
+            </audio>
+            <button onclick="playAudio('audioPlayer4')">Play</button>
+            <button onclick="pauseAudio('audioPlayer4')">Pause</button>
+        </div><br>
+        <li id="ap5" onclick="ap5()">With you</li>
+        <div id="s5" class="kar">
+            <h3>Song Name: With you</h3>
+            <h3>Minutes: 2:34</h3>
+            <h3>Release Year: 2023</h3>
+            <h3>Listeners: 211,972,059</h3>
+            <audio id="audioPlayer5">
+                <source src="With You Ap Dhillon 128 Kbps.mp3" type="audio/mpeg">
+            </audio>
+            <button onclick="playAudio('audioPlayer5')">Play</button>
+            <button onclick="pauseAudio('audioPlayer5')">Pause</button>
+        </div>
+    </ol>
+    
+<script>
+    function playAudio(id) {
+            var audio = document.getElementById(id);
+            audio.play();
+        }
+        function pauseAudio(id) {
+            var audio = document.getElementById(id);
+            audio.pause();
+        }
+    
+    $(document).ready(function(){
+        $("#ap1").click(function ap1(){ $("#s1").toggle("slow"); });
+        $("#ap2").click(function ap2(){ $("#s2").toggle("slow"); });
+        $("#ap3").click(function ap3(){ $("#s3").toggle("slow"); });
+        $("#ap4").click(function ap4(){ $("#s4").toggle("slow"); });
+        $("#ap5").click(function ap5(){ $("#s5").toggle("slow"); });
+    });
+</script>
+</body>
+</html>

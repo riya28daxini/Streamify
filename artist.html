@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    
+    <title>Document</title>
+    <style>
+        body{
+            background-color: black;
+        }
+        #h1{
+            color: rgb(60, 107, 160);
+            font-family: 'Times New Roman', Times, serif;
+            font-size: 50px;
+            text-align: center;
+        }
+        h2{
+            color: rgb(221, 38, 160);
+            font-family: 'Times New Roman', Times, serif;
+            font-size: 50px;
+        }
+        p{
+            color: rgb(194, 105, 214);
+            font-family: 'Times New Roman', Times, serif;
+            font-size: 35px;
+        }
+        img{
+            height:300px;
+            width:300px;
+            display: inline-block;
+            position: relative;
+            left:100px;
+        }
+        .art{
+            position: relative;
+            left:200px;
+            top:-60px;
+        }
+
+    </style>
+</head>
+<body>
+    <h1 id="h1"><i>CLASSIFICATION AS PER ARTIST</i></h1>
+    <br><br>
+
+    <div id="honey">
+        <img src="honey_singh.jpeg" onclick="honey()">
+        <div id="honey1" style="display: inline-block;" class="art">
+           <h2>HONEY SINGH</h2>
+           <p>Monthly listeners: 20.4M</p>
+           <p>Type of song: Party-Style</p>
+        </div>
+    </div>
+    <hr style="border: 1px solid rgb(60, 107, 160);">
+    <br><br>
+
+    <br><br>
+    <div id="karan">
+        <img src="karan_aujla.jpeg" onclick="karan()" >
+        <div id="karan1" style="display: inline-block;" class="art">
+           <h2>KARAN AUJLA</h2>
+           <p>Monthly listeners: 16M</p>
+           <p>Type of song: Blending Hip-Hop</p>
+        </div>
+    </div>
+    <hr style="border: 1px solid rgb(60, 107, 160);">
+    <br><br>
+
+    <br><br>
+    <div id="ap">
+        <img src="ap_dillon.jpeg" onclick="ap()">
+        <div id="ap1" style="display: inline-block;" class="art">
+           <h2>AP DHILLON</h2>
+           <p>Monthly listeners: 13.1M</p>
+           <p>Type of song: Punjabi Pop, Hip-Hop</p>
+        </div>
+    </div>
+    <hr style="border: 1px solid rgb(60, 107, 160);">
+    <br><br>
+
+    <br><br>
+    <div id="arjit">
+        <img src="arjit_singh.jpeg" onclick="arijit()">
+        <div id="arjit1" style="display: inline-block;" class="art">
+           <h2>ARJIT SINGH</h2>
+           <p>Monthly listeners: 44M</p>
+           <p>Type of song: Romantic And <br>Heartbreak Songs</p>
+        </div>
+    </div>
+    <hr style="border: 1px solid rgb(60, 107, 160);">
+    <br><br>
+
+    <br><br>
+    <div id="pritam">
+        <img src="pritam_chak.jpeg" onclick="pritam()">
+        <div id="pritam1" style="display: inline-block;" class="art">
+           <h2>PRITAM CHAKRABORTY</h2>
+           <p>Monthly listeners: 40.6M</p>
+           <p>Type of song: Rock and Sufi</p>
+        </div>
+    </div>
+    <hr style="border: 1px solid rgb(60, 107, 160);">
+    <br><br>
+
+    <br><br>
+    <div id="arman">
+        <img src="arman_malik.jpeg" onclick="arman()">
+        <div id="arman1" style="display: inline-block;" class="art">
+           <h2>ARMAN MALIK</h2>
+           <p>Monthly listeners: 15.5M</p>
+           <p>Type of song: Romantic</p>
+        </div>
+    </div>
+    <hr style="border: 1px solid rgb(60, 107, 160);">
+    
+
+    <script>
+        function honey(){
+            window.location.href = 'honey_singh.html';
+         }
+         function karan(){
+            window.location.href = 'karan_aujla.html';
+         }
+         function ap(){
+            window.location.href = 'ap_dhillon.html';
+         }
+         function arijit(){
+            window.location.href = 'arijit_singh.html';
+         }
+         function pritam(){
+            window.location.href = 'pritam_chak.html';
+         }
+         function arman(){
+            window.location.href = 'arman_malik.html';
+         }
+
+    </script>
+</body>
+</html>

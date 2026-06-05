@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+    <title>Armaan Malik</title>
+    <style>
+        body {
+            background-color: black;
+            color: white;
+            font-family: 'Times New Roman', Times, serif;
+        }
+        h1 {
+            color: rgb(221, 38, 160);
+            font-size: 50px;
+            text-align: center;
+        }
+        .container {
+            display: flex;
+            align-items: center; 
+            justify-content: center;
+            gap: 40px; 
+            margin: 50px;
+        }
+        img {
+            height: 300px;
+            width: 300px;
+        }
+        .text {
+            max-width: 600px;
+            font-size: 25px;
+            color: rgb(194, 105, 214);
+            line-height: 1.5; 
+        }
+        h2{
+            color: rgb(221, 38, 160);
+            font-size: 50px;
+            text-align: center;
+        }
+        li{
+            color: rgb(60, 107, 160);
+            font-size: 35px;
+            margin-left: 25px;
+        }
+        .song-info {
+            display: none;
+            background-color: rgb(126, 170, 220);
+            color:  rgb(221, 38, 160); 
+            padding: 20px; 
+            margin: 20px;
+            border: 2px solid rgb(221, 38, 160);
+            border-radius: 10px;      
+        }
+        h3{
+            font-size: large;
+            margin-left: 50px;
+        }
+        button{
+            background-color: rgb(221, 38, 160);
+            color: rgb(60, 107, 160);
+            margin-left: 50px;
+            height: 50px;
+            width: 50px;
+            border-radius: 10px;
+        }
+    </style>
+</head>
+<body>
+    <h1>ARMAAN MALIK</h1>
+
+    <div class="container">
+        <img src="arman_malik.jpeg" alt="Armaan Malik">
+        <p class="text">
+            Armaan Malik is a multilingual singer-songwriter with over 10 billion streams for more than 300 songs in various languages. 
+            He has made a significant mark in both the Indian and global music industries with chart-topping hits and multiple awards.
+        </p>
+    </div>
+
+    <h2>List of Songs</h2>
+    <ol>
+        <li id="song1" onclick="arman1()">Chale Aana</li>
+        <div id="info1" class="song-info">
+            <h3>Song Name: Chale Aana</h3>
+            <h3>Minutes: 3:24</h3>
+            <h3>Release Year: 2019</h3>
+            <h3>Listeners: 150,567,892</h3>
+            <audio id="audio1">
+                <source src="Chale Aana - De De Pyaar De 128 Kbps.mp3" type="audio/mpeg">
+            </audio>
+            <button onclick="playAudio('audio1')">Play</button>
+            <button onclick="pauseAudio('audio1')">Pause</button>
+        </div><br>
+        
+        <li id="song2" onclick="arman2()">Bol Do Na Zara</li>
+        <div id="info2" class="song-info">
+            <h3>Song Name: Bol Do Na Zara</h3>
+            <h3>Minutes: 3:42</h3>
+            <h3>Release Year: 2016</h3>
+            <h3>Listeners: 210,456,789</h3>
+            <audio id="audio2">
+                <source src="Bol Do Na Zara - Azhar 128 Kbps.mp3" type="audio/mpeg">
+            </audio>
+            <button onclick="playAudio('audio2')">Play</button>
+            <button onclick="pauseAudio('audio2')">Pause</button>
+        </div><br>
+        
+        <li id="song3" onclick="arman3()">Jab Tak</li>
+        <div id="info3" class="song-info">
+            <h3>Song Name: Jab Tak</h3>
+            <h3>Minutes: 3:56</h3>
+            <h3>Release Year: 2016</h3>
+            <h3>Listeners: 180,324,567</h3>
+            <audio id="audio3">
+                <source src="Jab Tak - M.S. Dhoni - The Untold Story 128 Kbps.mp3" type="audio/mpeg">
+            </audio>
+            <button onclick="playAudio('audio3')">Play</button>
+            <button onclick="pauseAudio('audio3')">Pause</button>
+        </div><br>
+        
+        <li id="song4" onclick="arman4()">Sab Tera</li>
+        <div id="info4" class="song-info">
+            <h3>Song Name: Sab Tera</h3>
+            <h3>Minutes: 3:12</h3>
+            <h3>Release Year: 2016</h3>
+            <h3>Listeners: 220,987,543</h3>
+            <audio id="audio4">
+                <source src="Sab Tera - Baaghi 128 Kbps.mp3" type="audio/mpeg">
+            </audio>
+            <button onclick="playAudio('audio4')">Play</button>
+            <button onclick="pauseAudio('audio4')">Pause</button>
+        </div><br>
+        
+        <li id="song5" onclick="arman5()">Wajah Tum Ho</li>
+        <div id="info5" class="song-info">
+            <h3>Song Name: Wajah Tum Ho</h3>
+            <h3>Minutes: 4:23</h3>
+            <h3>Release Year: 2016</h3>
+            <h3>Listeners: 190,765,432</h3>
+            <audio id="audio5">
+                <source src="Wajah Tum Ho - Hate Story 3 128 Kbps.mp3" type="audio/mpeg">
+            </audio>
+            <button onclick="playAudio('audio5')">Play</button>
+            <button onclick="pauseAudio('audio5')">Pause</button>
+        </div><br>
+    </ol>
+
+    <script>
+         function playAudio(id) {
+            var audio = document.getElementById(id);
+            audio.play();
+        }
+        function pauseAudio(id) {
+            var audio = document.getElementById(id);
+            audio.pause();
+        }
+        $(document).ready(function(){
+            $("#song1").click(function arman1() { $("#info1").toggle("slow"); });
+            $("#song2").click(function arman2() { $("#info2").toggle("slow"); });
+            $("#song3").click(function arman3() { $("#info3").toggle("slow"); });
+            $("#song4").click(function arman4() { $("#info4").toggle("slow"); });
+            $("#song5").click(function arman5() { $("#info5").toggle("slow"); });
+        });
+    </script>
+</body>
+</html>
