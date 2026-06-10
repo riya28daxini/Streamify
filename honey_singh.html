@@ -2,7 +2,8 @@
 <html lang="en">
 <head>
     <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
-    <title>Honey Singh</title>
+    <script src="player.js"></script>
+    <title>Honey Singh - Streamify</title>
     <style>
         body {
             background-color: black;
@@ -75,88 +76,64 @@
     </div>
     <h2>List of Songs</h2>
     <ol>
-        <li id="honey1" onclick="honey1()">Millionaire<br></li>
+        <li id="honey1">Millionaire</li>
         <div id="s1" class="honey">
             <h3>Song Name: Millionaire</h3>
             <h3>Minutes: 3:19</h3>
             <h3>Release Year: 2024</h3>
             <h3>Listeners: 139,040,283</h3>
-            <audio id="audioPlayer1">
-                <source src="Millionaire - Glory 320 Kbps.mp3" type="audio/mpeg">
-            </audio>
-            <button onclick="playAudio('audioPlayer1')">Play</button>
-            <button onclick="pauseAudio('audioPlayer1')">Pause</button>
+            <button onclick="playSong('Millionaire - Glory 320 Kbps.mp3', 'Millionaire')">Play</button>
+            <button onclick="pauseSong()">Pause</button>
         </div>
         <br>
-        <li id="honey2" onclick="honey2()">Blue Eyes<br></li>
+        <li id="honey2">Blue Eyes</li>
         <div id="s2" class="honey">
             <h3>Song Name: Blue Eyes</h3>
             <h3>Minutes: 3:40</h3>
             <h3>Release Year: 2013</h3>
             <h3>Listeners: 168,348,152</h3>
-            <audio id="audioPlayer2">
-                <source src="Blue Eyes Yo Yo Honey Singh 128 Kbps.mp3" type="audio/mpeg">
-            </audio>
-            <button onclick="playAudio('audioPlayer2')">Play</button>
-            <button onclick="pauseAudio('audioPlayer2')">Pause</button>
+            <button onclick="playSong('Blue Eyes Yo Yo Honey Singh 128 Kbps.mp3', 'Blue Eyes')">Play</button>
+            <button onclick="pauseSong()">Pause</button>
         </div>
         <br>
-        <li id="honey3" onclick="honey3()">Dheree Dheree<br></li>
+        <li id="honey3">Dheree Dheree</li>
         <div id="s3" class="honey">
             <h3>Song Name: Dheree Dheree</h3>
             <h3>Minutes: 3:32</h3>
             <h3>Release Year: 2015</h3>
             <h3>Listeners: 118,371,213</h3>
-            <audio id="audioPlayer3">
-                <source src="Dheere Dheere Yo Yo Honey Singh 128 Kbps.mp3" type="audio/mpeg">
-            </audio>
-            <button onclick="playAudio('audioPlayer3')">Play</button>
-            <button onclick="pauseAudio('audioPlayer3')">Pause</button>
+            <button onclick="playSong('Dheere Dheere Yo Yo Honey Singh 128 Kbps.mp3', 'Dheree Dheree')">Play</button>
+            <button onclick="pauseSong()">Pause</button>
         </div>
         <br>
-        <li id="honey4" onclick="honey4()">Love Dose<br></li>
+        <li id="honey4">Love Dose</li>
         <div id="s4" class="honey">
             <h3>Song Name: Love Dose</h3>
             <h3>Minutes: 3:44</h3>
             <h3>Release Year: 2014</h3>
             <h3>Listeners: 182,356,124</h3>
-            <audio id="audioPlayer4">
-                <source src="Love Dose - Desi Kalakaar 128 Kbps.mp3" type="audio/mpeg">
-            </audio>
-            <button onclick="playAudio('audioPlayer4')">Play</button>
-            <button onclick="pauseAudio('audioPlayer4')">Pause</button>
+            <button onclick="playSong('Love Dose - Desi Kalakaar 128 Kbps.mp3', 'Love Dose')">Play</button>
+            <button onclick="pauseSong()">Pause</button>
         </div>
         <br>
-        <li id="honey5" onclick="honey5()">Desi Kalakaar<br></li>
+        <li id="honey5">Desi Kalakaar</li>
         <div id="s5" class="honey">
             <h3>Song Name: Desi Kalakaar</h3>
             <h3>Minutes: 4:13</h3>
             <h3>Release Year: 2014</h3>
             <h3>Listeners: 205,188,967</h3>
-            <audio id="audioPlayer5">
-                <source src="Desi Kalakaar - Desi Kalakaar 128 Kbps.mp3" type="audio/mpeg">
-            </audio>
-            <button onclick="playAudio('audioPlayer5')">Play</button>
-            <button onclick="pauseAudio('audioPlayer5')">Pause</button>
+            <button onclick="playSong('Desi Kalakaar - Desi Kalakaar 128 Kbps.mp3', 'Desi Kalakaar')">Play</button>
+            <button onclick="pauseSong()">Pause</button>
         </div>
         <br>
     </ol>
     <script>
-         function playAudio(id) {
-            var audio = document.getElementById(id);
-            audio.play();
-        }
-        function pauseAudio(id) {
-            var audio = document.getElementById(id);
-            audio.pause();
-        }
-
         $(document).ready(function(){
-            $("#honey1").click(function honey1(){ $("#s1").toggle("slow"); });
-            $("#honey2").click(function honey2(){ $("#s2").toggle("slow"); });
-            $("#honey3").click(function honey3(){ $("#s3").toggle("slow"); });
-            $("#honey4").click(function honey4(){ $("#s4").toggle("slow"); });
-            $("#honey5").click(function honey5(){ $("#s5").toggle("slow"); });
+            $("#honey1").click(function(){ $("#s1").toggle("slow"); });
+            $("#honey2").click(function(){ $("#s2").toggle("slow"); });
+            $("#honey3").click(function(){ $("#s3").toggle("slow"); });
+            $("#honey4").click(function(){ $("#s4").toggle("slow"); });
+            $("#honey5").click(function(){ $("#s5").toggle("slow"); });
         });
     </script>
 </body>

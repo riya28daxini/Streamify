@@ -1,13 +1,166 @@
-<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Frameset//EN">
-<html>
+<!DOCTYPE html>
+<html lang="en">
 <head>
+    <meta charset="UTF-8">
     <title>Streamify</title>
+    <style>
+        * { box-sizing: border-box; margin: 0; padding: 0; }
+        html, body { height: 100%; overflow: hidden; }
+        body {
+            background-color: black;
+            font-family: 'Times New Roman', Times, serif;
+            display: flex;
+            flex-direction: column;
+        }
+        #top-bar {
+            flex: 0 0 20%;
+            min-height: 120px;
+            display: flex;
+            flex-direction: column;
+            border-bottom: 2px solid rgb(60, 107, 160);
+        }
+        .header {
+            flex: 1;
+            display: flex;
+            align-items: center;
+            padding: 0 12px;
+            position: relative;
+        }
+        h1 {
+            color: rgb(185, 57, 151);
+            font-size: 42px;
+            margin-left: 160px;
+        }
+        img.main {
+            position: absolute;
+            left: 12px;
+            top: 8px;
+            height: 90px;
+            width: 120px;
+        }
+        img.sub {
+            height: 70px;
+            width: 70px;
+            position: absolute;
+            left: 50%;
+            top: 10px;
+            animation: sub 3s infinite ease-in-out alternate;
+        }
+        @keyframes sub {
+            0% { left: 45%; transform: rotate(0deg); }
+            50% { left: 55%; transform: rotate(90deg); }
+            100% { left: 65%; transform: rotate(180deg); }
+        }
+        .signup-btn {
+            position: absolute;
+            right: 12px;
+            top: 50%;
+            transform: translateY(-50%);
+            height: 50px;
+            width: 90px;
+            background-color: rgb(51, 50, 50);
+            color: aliceblue;
+            border-radius: 20px;
+            border: none;
+            cursor: pointer;
+            font-size: 14px;
+        }
+        .signup-btn:hover { background-color: rgb(80, 78, 78); }
+        #player-bar {
+            display: none;
+            align-items: center;
+            gap: 10px;
+            padding: 6px 16px;
+            background: linear-gradient(90deg, rgb(30, 30, 30), rgb(45, 25, 40));
+            border-top: 2px solid rgb(221, 38, 160);
+            flex-shrink: 0;
+        }
+        #player-title {
+            color: rgb(194, 105, 214);
+            font-size: 14px;
+            min-width: 120px;
+            max-width: 200px;
+            white-space: nowrap;
+            overflow: hidden;
+            text-overflow: ellipsis;
+        }
+        #player-play, #player-stop {
+            background-color: rgb(221, 38, 160);
+            color: white;
+            border: none;
+            border-radius: 50%;
+            width: 32px;
+            height: 32px;
+            cursor: pointer;
+            font-size: 14px;
+            flex-shrink: 0;
+        }
+        #player-stop {
+            border-radius: 8px;
+            width: 36px;
+            font-size: 11px;
+        }
+        #player-progress {
+            flex: 1;
+            accent-color: rgb(221, 38, 160);
+            cursor: pointer;
+            min-width: 60px;
+        }
+        #player-time {
+            color: rgb(126, 170, 220);
+            font-size: 12px;
+            white-space: nowrap;
+            flex-shrink: 0;
+        }
+        .now-label {
+            color: rgb(60, 107, 160);
+            font-size: 11px;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            flex-shrink: 0;
+        }
+        #app-body {
+            flex: 1;
+            display: flex;
+            min-height: 0;
+        }
+        #app-body iframe {
+            border: none;
+            height: 100%;
+        }
+        #sidebar-frame {
+            width: 25%;
+            border-right: 2px solid rgb(60, 107, 160);
+        }
+        #content-frame {
+            width: 75%;
+        }
+    </style>
 </head>
-<frameset rows="20%,80%">
-    <frame src="nav.html">
-        <frameset cols="25%,75%">
-            <frame src="frame1.html">
-            <frame name="frame2" src="frame2.html">
-        </frameset>
-</frameset>
+<body>
+    <div id="top-bar">
+        <div class="header">
+            <h1><i>STREAMIFY</i></h1>
+            <img class="main" src="4e394c47-51b8-4124-8af4-0d5a91136b3f.webp" alt="Streamify logo">
+            <img class="sub" src="sy-removebg-preview.png" alt="">
+            <a href="SignUp.html" target="frame2"><button class="signup-btn">Sign Up</button></a>
+        </div>
+        <div id="player-bar">
+            <span class="now-label">Now Playing</span>
+            <span id="player-title">No song playing</span>
+            <button id="player-play" title="Play / Pause">▶</button>
+            <button id="player-stop" title="Stop">Stop</button>
+            <input type="range" id="player-progress" min="0" max="100" value="0">
+            <span id="player-time">0:00 / 0:00</span>
+        </div>
+    </div>
+
+    <div id="app-body">
+        <iframe id="sidebar-frame" name="frame1" src="frame1.html" title="Categories"></iframe>
+        <iframe id="content-frame" name="frame2" src="frame2.html" title="Content"></iframe>
+    </div>
+
+    <audio id="streamify-audio" preload="metadata"></audio>
+    <script src="player.js"></script>
+</body>
 </html>

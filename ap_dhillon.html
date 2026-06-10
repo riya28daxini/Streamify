@@ -2,7 +2,8 @@
 <html lang="en">
 <head>
     <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
-    <title>AP Dhillon</title>
+    <script src="player.js"></script>
+    <title>AP Dhillon - Streamify</title>
     <style>
         body {
             background-color: black;
@@ -79,86 +80,62 @@
 
     <h2>List of Songs</h2>
     <ol>
-        <li id="ap1" onclick="ap1()">Afsos</li>
+        <li id="ap1">Afsos</li>
         <div id="s1" class="kar">
             <h3>Song Name: Afsos</h3>
             <h3>Minutes: 2:58</h3>
             <h3>Release Year: 2023</h3>
             <h3>Listeners: 85,764,230</h3>
-            <audio id="audioPlayer1">
-                <source src="Afsos Anuv Jain 128 Kbps.mp3" type="audio/mpeg">
-            </audio>
-            <button onclick="playAudio('audioPlayer1')">Play</button>
-            <button onclick="pauseAudio('audioPlayer1')">Pause</button>
+            <button onclick="playSong('Afsos Anuv Jain 128 Kbps.mp3', 'Afsos')">Play</button>
+            <button onclick="pauseSong()">Pause</button>
         </div>
         <br>
-        <li id="ap2" onclick="ap2()">Excuses</li>
+        <li id="ap2">Excuses</li>
         <div id="s2" class="kar">
             <h3>Song Name: Excuses</h3>
             <h3>Minutes: 3:20</h3>
             <h3>Release Year: 2021</h3>
             <h3>Listeners: 210,457,890</h3>
-            <audio id="audioPlayer2">
-                <source src="Excuses Ap Dhillon 128 Kbps.mp3" type="audio/mpeg">
-            </audio>
-            <button onclick="playAudio('audioPlayer2')">Play</button>
-            <button onclick="pauseAudio('audioPlayer2')">Pause</button>
+            <button onclick="playSong('Excuses Ap Dhillon 128 Kbps.mp3', 'Excuses')">Play</button>
+            <button onclick="pauseSong()">Pause</button>
         </div>
         <br>
-        <li id="ap3" onclick="ap3()">Old Money</li>
+        <li id="ap3">Old Money</li>
         <div id="s3" class="kar">
             <h3>Song Name: Old Money</h3>
             <h3>Minutes: 3:05</h3>
             <h3>Release Year: 2024</h3>
             <h3>Listeners: 78,394,210</h3>
-            <audio id="audioPlayer3">
-                <source src="Old Money - AP Dhillon 128 Kbps.mp3" type="audio/mpeg">
-            </audio>
-            <button onclick="playAudio('audioPlayer3')">Play</button>
-            <button onclick="pauseAudio('audioPlayer3')">Pause</button>
+            <button onclick="playSong('Old Money - AP Dhillon 128 Kbps.mp3', 'Old Money')">Play</button>
+            <button onclick="pauseSong()">Pause</button>
         </div><br>
-        <li id="ap4" onclick="ap4()">Faraar</li>
+        <li id="ap4">Faraar</li>
         <div id="s4" class="kar">
             <h3>Song Name: Faraar</h3>
             <h3>Minutes: 2:10</h3>
             <h3>Release Year: 2019</h3>
             <h3>Listeners: 127,112,778</h3>
-            <audio id="audioPlayer4">
-                <source src="Faraar - Akull 128 Kbps.mp3" type="audio/mpeg">
-            </audio>
-            <button onclick="playAudio('audioPlayer4')">Play</button>
-            <button onclick="pauseAudio('audioPlayer4')">Pause</button>
+            <button onclick="playSong('Faraar - Akull 128 Kbps.mp3', 'Faraar')">Play</button>
+            <button onclick="pauseSong()">Pause</button>
         </div><br>
-        <li id="ap5" onclick="ap5()">With you</li>
+        <li id="ap5">With you</li>
         <div id="s5" class="kar">
             <h3>Song Name: With you</h3>
             <h3>Minutes: 2:34</h3>
             <h3>Release Year: 2023</h3>
             <h3>Listeners: 211,972,059</h3>
-            <audio id="audioPlayer5">
-                <source src="With You Ap Dhillon 128 Kbps.mp3" type="audio/mpeg">
-            </audio>
-            <button onclick="playAudio('audioPlayer5')">Play</button>
-            <button onclick="pauseAudio('audioPlayer5')">Pause</button>
+            <button onclick="playSong('With You Ap Dhillon 128 Kbps.mp3', 'With you')">Play</button>
+            <button onclick="pauseSong()">Pause</button>
         </div>
     </ol>
     
 <script>
-    function playAudio(id) {
-            var audio = document.getElementById(id);
-            audio.play();
-        }
-        function pauseAudio(id) {
-            var audio = document.getElementById(id);
-            audio.pause();
-        }
-    
     $(document).ready(function(){
-        $("#ap1").click(function ap1(){ $("#s1").toggle("slow"); });
-        $("#ap2").click(function ap2(){ $("#s2").toggle("slow"); });
-        $("#ap3").click(function ap3(){ $("#s3").toggle("slow"); });
-        $("#ap4").click(function ap4(){ $("#s4").toggle("slow"); });
-        $("#ap5").click(function ap5(){ $("#s5").toggle("slow"); });
+        $("#ap1").click(function(){ $("#s1").toggle("slow"); });
+        $("#ap2").click(function(){ $("#s2").toggle("slow"); });
+        $("#ap3").click(function(){ $("#s3").toggle("slow"); });
+        $("#ap4").click(function(){ $("#s4").toggle("slow"); });
+        $("#ap5").click(function(){ $("#s5").toggle("slow"); });
     });
 </script>
 </body>

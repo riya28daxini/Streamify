@@ -2,7 +2,8 @@
 <html lang="en">
 <head>
     <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
-    <title>Armaan Malik</title>
+    <script src="player.js"></script>
+    <title>Armaan Malik - Streamify</title>
     <style>
         body {
             background-color: black;
@@ -77,87 +78,64 @@
 
     <h2>List of Songs</h2>
     <ol>
-        <li id="song1" onclick="arman1()">Chale Aana</li>
+        <li id="song1">Chale Aana</li>
         <div id="info1" class="song-info">
             <h3>Song Name: Chale Aana</h3>
             <h3>Minutes: 3:24</h3>
             <h3>Release Year: 2019</h3>
             <h3>Listeners: 150,567,892</h3>
-            <audio id="audio1">
-                <source src="Chale Aana - De De Pyaar De 128 Kbps.mp3" type="audio/mpeg">
-            </audio>
-            <button onclick="playAudio('audio1')">Play</button>
-            <button onclick="pauseAudio('audio1')">Pause</button>
+            <button onclick="playSong('Chale Aana - De De Pyaar De 128 Kbps.mp3', 'Chale Aana')">Play</button>
+            <button onclick="pauseSong()">Pause</button>
         </div><br>
         
-        <li id="song2" onclick="arman2()">Bol Do Na Zara</li>
+        <li id="song2">Bol Do Na Zara</li>
         <div id="info2" class="song-info">
             <h3>Song Name: Bol Do Na Zara</h3>
             <h3>Minutes: 3:42</h3>
             <h3>Release Year: 2016</h3>
             <h3>Listeners: 210,456,789</h3>
-            <audio id="audio2">
-                <source src="Bol Do Na Zara - Azhar 128 Kbps.mp3" type="audio/mpeg">
-            </audio>
-            <button onclick="playAudio('audio2')">Play</button>
-            <button onclick="pauseAudio('audio2')">Pause</button>
+            <button onclick="playSong('Bol Do Na Zara - Azhar 128 Kbps.mp3', 'Bol Do Na Zara')">Play</button>
+            <button onclick="pauseSong()">Pause</button>
         </div><br>
         
-        <li id="song3" onclick="arman3()">Jab Tak</li>
+        <li id="song3">Jab Tak</li>
         <div id="info3" class="song-info">
             <h3>Song Name: Jab Tak</h3>
             <h3>Minutes: 3:56</h3>
             <h3>Release Year: 2016</h3>
             <h3>Listeners: 180,324,567</h3>
-            <audio id="audio3">
-                <source src="Jab Tak - M.S. Dhoni - The Untold Story 128 Kbps.mp3" type="audio/mpeg">
-            </audio>
-            <button onclick="playAudio('audio3')">Play</button>
-            <button onclick="pauseAudio('audio3')">Pause</button>
+            <button onclick="playSong('Jab Tak - M.S. Dhoni - The Untold Story 128 Kbps.mp3', 'Jab Tak')">Play</button>
+            <button onclick="pauseSong()">Pause</button>
         </div><br>
         
-        <li id="song4" onclick="arman4()">Sab Tera</li>
+        <li id="song4">Sab Tera</li>
         <div id="info4" class="song-info">
             <h3>Song Name: Sab Tera</h3>
             <h3>Minutes: 3:12</h3>
             <h3>Release Year: 2016</h3>
             <h3>Listeners: 220,987,543</h3>
-            <audio id="audio4">
-                <source src="Sab Tera - Baaghi 128 Kbps.mp3" type="audio/mpeg">
-            </audio>
-            <button onclick="playAudio('audio4')">Play</button>
-            <button onclick="pauseAudio('audio4')">Pause</button>
+            <button onclick="playSong('Sab Tera - Baaghi 128 Kbps.mp3', 'Sab Tera')">Play</button>
+            <button onclick="pauseSong()">Pause</button>
         </div><br>
         
-        <li id="song5" onclick="arman5()">Wajah Tum Ho</li>
+        <li id="song5">Wajah Tum Ho</li>
         <div id="info5" class="song-info">
             <h3>Song Name: Wajah Tum Ho</h3>
             <h3>Minutes: 4:23</h3>
             <h3>Release Year: 2016</h3>
             <h3>Listeners: 190,765,432</h3>
-            <audio id="audio5">
-                <source src="Wajah Tum Ho - Hate Story 3 128 Kbps.mp3" type="audio/mpeg">
-            </audio>
-            <button onclick="playAudio('audio5')">Play</button>
-            <button onclick="pauseAudio('audio5')">Pause</button>
+            <button onclick="playSong('Wajah Tum Ho - Hate Story 3 128 Kbps.mp3', 'Wajah Tum Ho')">Play</button>
+            <button onclick="pauseSong()">Pause</button>
         </div><br>
     </ol>
 
     <script>
-         function playAudio(id) {
-            var audio = document.getElementById(id);
-            audio.play();
-        }
-        function pauseAudio(id) {
-            var audio = document.getElementById(id);
-            audio.pause();
-        }
         $(document).ready(function(){
-            $("#song1").click(function arman1() { $("#info1").toggle("slow"); });
-            $("#song2").click(function arman2() { $("#info2").toggle("slow"); });
-            $("#song3").click(function arman3() { $("#info3").toggle("slow"); });
-            $("#song4").click(function arman4() { $("#info4").toggle("slow"); });
-            $("#song5").click(function arman5() { $("#info5").toggle("slow"); });
+            $("#song1").click(function(){ $("#info1").toggle("slow"); });
+            $("#song2").click(function(){ $("#info2").toggle("slow"); });
+            $("#song3").click(function(){ $("#info3").toggle("slow"); });
+            $("#song4").click(function(){ $("#info4").toggle("slow"); });
+            $("#song5").click(function(){ $("#info5").toggle("slow"); });
         });
     </script>
 </body>

@@ -2,7 +2,8 @@
 <html lang="en">
 <head>
     <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
-    <title>Pritam Chakraborty</title>
+    <script src="player.js"></script>
+    <title>Pritam Chakraborty - Streamify</title>
     <style>
         body {
             background-color: black;
@@ -78,87 +79,64 @@
 
     <h2>List of Songs</h2>
     <ol>
-        <li id="pritam1" onclick="pritam1()">Tum Se Hi</li>
+        <li id="pritam1">Tum Se Hi</li>
         <div id="s1" class="kar">
             <h3>Song Name: Tum Se Hi</h3>
             <h3>Minutes: 4:22</h3>
             <h3>Release Year: 2007</h3>
             <h3>Listeners: 134,762,543</h3>
-            <audio id="audioPlayer1">
-                <source src="Tum Se Hi - Jab We Met 128 Kbps.mp3" type="audio/mpeg">
-            </audio>
-            <button onclick="playAudio('audioPlayer1')">Play</button>
-            <button onclick="pauseAudio('audioPlayer1')">Pause</button>
+            <button onclick="playSong('Tum Se Hi - Jab We Met 128 Kbps.mp3', 'Tum Se Hi')">Play</button>
+            <button onclick="pauseSong()">Pause</button>
         </div>
         <br>
-        <li id="pritam2" onclick="pritam2()">Subhanallah</li>
+        <li id="pritam2">Subhanallah</li>
         <div id="s2" class="kar">
             <h3>Song Name: Subhanallah</h3>
             <h3>Minutes: 4:45</h3>
             <h3>Release Year: 2013</h3>
             <h3>Listeners: 89,547,234</h3>
-            <audio id="audioPlayer2">
-                <source src="Subhanallah - Yeh Jawaani Hai Deewani 128 Kbps.mp3" type="audio/mpeg">
-            </audio>
-            <button onclick="playAudio('audioPlayer2')">Play</button>
-            <button onclick="pauseAudio('audioPlayer2')">Pause</button>
+            <button onclick="playSong('Subhanallah - Yeh Jawaani Hai Deewani 128 Kbps.mp3', 'Subhanallah')">Play</button>
+            <button onclick="pauseSong()">Pause</button>
         </div>
         <br>
-        <li id="pritam3" onclick="pritam3()">Shayad</li>
+        <li id="pritam3">Shayad</li>
         <div id="s3" class="kar">
             <h3>Song Name: Shayad</h3>
             <h3>Minutes: 4:07</h3>
             <h3>Release Year: 2020</h3>
             <h3>Listeners: 76,245,123</h3>
-            <audio id="audioPlayer3">
-                <source src="Shayad (Reprise) - Love Aaj Kal 192 Kbps.mp3" type="audio/mpeg">
-            </audio>
-            <button onclick="playAudio('audioPlayer3')">Play</button>
-            <button onclick="pauseAudio('audioPlayer3')">Pause</button>
+            <button onclick="playSong('Shayad (Reprise) - Love Aaj Kal 192 Kbps.mp3', 'Shayad')">Play</button>
+            <button onclick="pauseSong()">Pause</button>
         </div>
         <br>
-        <li id="pritam4" onclick="pritam4()">Tum Kya Mile</li>
+        <li id="pritam4">Tum Kya Mile</li>
         <div id="s4" class="kar">
             <h3>Song Name: Tum Kya Mile</h3>
             <h3>Minutes: 4:37</h3>
             <h3>Release Year: 2024</h3>
             <h3>Listeners: 235,476,731</h3>
-            <audio id="audioPlayer4">
-                <source src="Tum Kya Mile Shreyas Version - Rocky Aur Rani Kii Prem Kahaani 128 Kbps.mp3" type="audio/mpeg">
-            </audio>
-            <button onclick="playAudio('audioPlayer4')">Play</button>
-            <button onclick="pauseAudio('audioPlayer4')">Pause</button>
+            <button onclick="playSong('Tum Kya Mile Shreyas Version - Rocky Aur Rani Kii Prem Kahaani 128 Kbps.mp3', 'Tum Kya Mile')">Play</button>
+            <button onclick="pauseSong()">Pause</button>
         </div>
         <br>
-        <li id="pritam5" onclick="pritam5()">Ilahi</li>
+        <li id="pritam5">Ilahi</li>
         <div id="s5" class="kar">
             <h3>Song Name: Ilahi</h3>
             <h3>Minutes: 3:48</h3>
             <h3>Release Year: 2013</h3>
             <h3>Listeners: 149,428,355</h3>
-            <audio id="audioPlayer5">
-                <source src="Ilahi - Yeh Jawaani Hai Deewani 128 Kbps.mp3" type="audio/mpeg">
-            </audio>
-            <button onclick="playAudio('audioPlayer5')">Play</button>
-            <button onclick="pauseAudio('audioPlayer5')">Pause</button>
+            <button onclick="playSong('Ilahi - Yeh Jawaani Hai Deewani 128 Kbps.mp3', 'Ilahi')">Play</button>
+            <button onclick="pauseSong()">Pause</button>
         </div>
         <br>
     </ol>
 <script>
-     function playAudio(id) {
-            var audio = document.getElementById(id);
-            audio.play();
-        }
-        function pauseAudio(id) {
-            var audio = document.getElementById(id);
-            audio.pause();
-        }
     $(document).ready(function(){
-        $("#pritam1").click(function pritam1(){ $("#s1").toggle("slow"); });
-        $("#pritam2").click(function pritam2(){ $("#s2").toggle("slow"); });
-        $("#pritam3").click(function pritam3(){ $("#s3").toggle("slow"); });
-        $("#pritam4").click(function pritam4(){ $("#s4").toggle("slow"); });
-        $("#pritam5").click(function pritam5(){ $("#s5").toggle("slow"); });
+        $("#pritam1").click(function(){ $("#s1").toggle("slow"); });
+        $("#pritam2").click(function(){ $("#s2").toggle("slow"); });
+        $("#pritam3").click(function(){ $("#s3").toggle("slow"); });
+        $("#pritam4").click(function(){ $("#s4").toggle("slow"); });
+        $("#pritam5").click(function(){ $("#s5").toggle("slow"); });
     });
 </script>
 </body>

@@ -2,7 +2,8 @@
 <html lang="en">
 <head>
     <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
-    <title>Document</title>
+    <script src="player.js"></script>
+    <title>Karan Aujla - Streamify</title>
     <style>
         body {
             background-color: black;
@@ -82,102 +83,65 @@
 
     <h2>List of Songs</h2>
     <ol>
-        <li id="kar1" onclick="kar1()">
-            Wavy<br></li>
+        <li id="kar1">Wavy</li>
             <div id="s1" class="kar">
                 <h3>Song Name: Wavy</h3>
                 <h3>Minutes: 2.41</h3>
                 <h3>Release Year: 2024</h3>
                 <h3>Listeners: 92,998,544</h3>
-                <audio id="audioPlayerkar1">
-                    <source src="Wavy - Karan Aujla 128 Kbps.mp3" type="audio/mpeg">
-                </audio>
-                <button onclick="playAudio('audioPlayerkar1')">Play</button>
-                <button onclick="pauseAudio('audioPlayerkar1')">Pause</button>
-                  
+                <button onclick="playSong('Wavy - Karan Aujla 128 Kbps.mp3', 'Wavy')">Play</button>
+                <button onclick="pauseSong()">Pause</button>
             </div>
         <br>
-        <li id="kar2" onclick="kar2()">
-            Tauba Tauba<br></li>
+        <li id="kar2">Tauba Tauba</li>
             <div id="s2" class="kar">
                 <h3>Song Name: Tauba Tauba</h3>
                 <h3>Minutes: 3:27</h3>
                 <h3>Release Year: 2024</h3>
                 <h3>Listeners: 174,360,938</h3>
-                <audio id="audioPlayerkar2">
-                    <source src="Tauba Tauba - Bad Newz 128 Kbps.mp3" type="audio/mpeg">
-                  </audio>
-                  <button onclick="playAudio('audioPlayerkar2')">Play</button>
-                  <button onclick="pauseAudio('audioPlayerkar2')">Pause</button>
-                  
+                <button onclick="playSong('Tauba Tauba - Bad Newz 128 Kbps.mp3', 'Tauba Tauba')">Play</button>
+                <button onclick="pauseSong()">Pause</button>
             </div>
         <br>
-        <li id="kar3" onclick="kar3()">
-            Aaye Haaye<br></li>
+        <li id="kar3">Aaye Haaye</li>
             <div id="s3" class="kar">
                 <h3>Song Name: Aaye Haaye</h3>
                 <h3>Minutes: 3:15</h3>
                 <h3>Release Year: 2024</h3>
                 <h3>Listeners: 32,927,866</h3>
-                <audio id="audioPlayerkar3">
-                    <source src="Aaye Haaye - Time To Dance 128 Kbps.mp3" type="audio/mpeg">
-                  </audio>
-                  <button onclick="playAudio('audioPlayerkar3')">Play</button>
-                  <button onclick="pauseAudio('audioPlayerkar3')">Pause</button>
-                  
+                <button onclick="playSong('Aaye Haaye - Time To Dance 128 Kbps.mp3', 'Aaye Haaye')">Play</button>
+                <button onclick="pauseSong()">Pause</button>
             </div>
         <br>
-        <li id="kar4" onclick="kar4()">
-            White Brown Black<br></li>
+        <li id="kar4">White Brown Black</li>
             <div id="s4" class="kar">
                 <h3>Song Name: White Brown Black</h3>
                 <h3>Minutes: 2:25 </h3>
                 <h3>Release Year: 2022</h3>
                 <h3>Listeners: 254,001,752</h3>
-                <audio id="audioPlayerkar4">
-                    <source src="White Brown Black - Karan Aujla 128 Kbps.mp3" type="audio/mpeg">
-                  </audio>
-                  <button onclick="playAudio('audioPlayerkar4')">Play</button>
-                  <button onclick="pauseAudio('audioPlayerkar4')">Pause</button>
-              
+                <button onclick="playSong('White Brown Black - Karan Aujla 128 Kbps.mp3', 'White Brown Black')">Play</button>
+                <button onclick="pauseSong()">Pause</button>
             </div>
         <br>
-        <li id="kar5" onclick="kar5()">
-            Tell Me<br></li>
+        <li id="kar5">Tell Me</li>
             <div id="s5" class="kar">
                 <h3>Song Name: Tell Me</h3>
                 <h3>Minutes: 3:06</h3>
                 <h3>Release Year: 2025</h3>
                 <h3>Listeners: 7,613,089</h3>
-                <audio id="audioPlayerkar5">
-                    <source src="Tell Me Karan Aujla 128 Kbps.mp3" type="audio/mpeg">
-                  </audio>
-                  <button onclick="playAudio('audioPlayerkar5')">Play</button>
-                  <button onclick="pauseAudio('audioPlayerkar5')">Pause</button>
-                  
+                <button onclick="playSong('Tell Me Karan Aujla 128 Kbps.mp3', 'Tell Me')">Play</button>
+                <button onclick="pauseSong()">Pause</button>
             </div>
         <br>
     </ol>
 <script>
-
-function playAudio(id) {
-            var audio = document.getElementById(id);
-            audio.play();
-        }
-        function pauseAudio(id) {
-            var audio = document.getElementById(id);
-            audio.pause();
-        }
-
    $(document).ready(function(){
-
-    $("#kar1").click(function kar1(){ $("#s1").toggle("slow"); });
-    $("#kar2").click(function kar2(){ $("#s2").toggle("slow"); });
-    $("#kar3").click(function kar3(){ $("#s3").toggle("slow"); });
-    $("#kar4").click(function kar4(){ $("#s4").toggle("slow"); });
-    $("#kar5").click(function kar5(){ $("#s5").toggle("slow"); });
-         
-      });
+    $("#kar1").click(function(){ $("#s1").toggle("slow"); });
+    $("#kar2").click(function(){ $("#s2").toggle("slow"); });
+    $("#kar3").click(function(){ $("#s3").toggle("slow"); });
+    $("#kar4").click(function(){ $("#s4").toggle("slow"); });
+    $("#kar5").click(function(){ $("#s5").toggle("slow"); });
+   });
 </script>
 </body>
 </html>
